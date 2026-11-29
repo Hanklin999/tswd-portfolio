@@ -6,13 +6,6 @@
 
 [**The Habitual Shopper**](https://carnegiemellon.shorthandstories.com/the-habitual-shopper-an-instacart-data-story/index.html) looks at what shoppers buy again, what they come back to, and what appears for the first time in their recorded order history.
 
-[Open the Shorthand story in a new page](https://carnegiemellon.shorthandstories.com/the-habitual-shopper-an-instacart-data-story/index.html)
-
-<script
-  src="https://carnegiemellon.shorthandstories.com/the-habitual-shopper-an-instacart-data-story/embed.js"
-  data-id="https://carnegiemellon.shorthandstories.com/the-habitual-shopper-an-instacart-data-story">
-</script>
-
 # Changes made since Part II
 
 In Part I, I wanted to see how often grocery shoppers buy the same things again. In Part II, I started looking beyond the previous order. For the final story, I focused on what that longer purchase history could tell us about the items in a basket.
@@ -40,3 +33,10 @@ I used ChatGPT to edit wording, troubleshoot the Datawrapper embeds, and help cr
 # Final thoughts
 
 If I had more time, I would test the Returning Favorites idea with grocery shoppers. I’d like to know when a reminder about an older purchase would be helpful and when it would just get in the way.
+
+[Open the Shorthand story in a new page](https://carnegiemellon.shorthandstories.com/the-habitual-shopper-an-instacart-data-story/index.html)
+
+<script
+  src="https://carnegiemellon.shorthandstories.com/the-habitual-shopper-an-instacart-data-story/embed.js"
+  data-id="https://carnegiemellon.shorthandstories.com/the-habitual-shopper-an-instacart-data-story">
+</script>

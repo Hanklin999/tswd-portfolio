@@ -10,7 +10,7 @@
 
 In Part I, I wanted to see how often grocery shoppers buy the same things again. In Part II, I started looking beyond the previous order. For the final story, I focused on what that longer purchase history could tell us about the items in a basket.
 
-I combined the three overlap charts into one so readers could compare products, aisles, and departments on the same scale. I also rebuilt the basket composition chart in Datawrapper and put the labels directly on the bar. To show how items move in and out of a basket, I created three fictional orders. The chicken, for example, appears in Order 8 and returns in Order 10.
+I combined the three overlap charts into one so readers could compare products, aisles, and departments on the same scale. I also rebuilt the basket composition chart in Datawrapper and put the labels directly on the bar. To make the three product-history categories easier to understand, I created a fictional three-order scenario. It shows how products can stay in the basket, disappear for one order, or return later. For example, the chicken appears in Order 8, is absent from Order 9, and returns in Order 10.
 
 ## The audience
 
